@@ -1,0 +1,6 @@
+{
+  "name": "ContractLens",
+  "description": "AI-Powered Contract Risk Analyzer for SMEs. Upload any legal contract and get an instant risk report with flagged clauses, plain-English explanations, and suggested rewrites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
