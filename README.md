@@ -1,133 +1,189 @@
 <div align="center">
 
-<img src="docs/assets/hero_banner.png" alt="ContractLens Hero Banner" width="100%" />
+<img src="docs/assets/hero_banner.png" alt="ContractLens — AI Contract Risk Analyzer" width="100%" />
 
 <br/>
 <br/>
 
-<a href="#"><img src="https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js 15"/></a>
-<a href="#"><img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19"/></a>
-<a href="#"><img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Gemini_AI-3.1_Pro-8B5CF6?style=for-the-badge&logo=google&logoColor=white" alt="Gemini AI"/></a>
-<a href="#"><img src="https://img.shields.io/badge/TailwindCSS-4.x-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/></a>
-<a href="#"><img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge" alt="MIT License"/></a>
-
-<br/>
-<br/>
-
-> **Legal documents belong to lawyers. Clarity belongs to you.**  
-> ContractLens is an AI-powered contract intelligence tool that helps SMEs and founders instantly surface hidden risks, understand legal jargon in plain English, and get actionable rewrites — without needing a law degree.
+[![Next.js](https://img.shields.io/badge/Next.js_15-App_Router-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React_19-Concurrent-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript_5.9-Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-Utility_First-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
 <br/>
 
-[**🚀 Try it Live**](#) · [**📖 Docs**](#getting-started) · [**🐛 Report Bug**](#) · [**✨ Request Feature**](#)
+### *Legal documents belong to lawyers. Clarity belongs to you.*
+
+**ContractLens** instantly surfaces hidden risks inside any legal contract — giving SME founders an expert-level risk report and plain-English clause rewrites in seconds, with zero legal background required.
+
+<br/>
+
+[🚀 **Get Started**](#-getting-started) &nbsp;·&nbsp; [🛡️ **Features**](#%EF%B8%8F-key-features) &nbsp;·&nbsp; [🗂️ **Project Structure**](#%EF%B8%8F-project-structure) &nbsp;·&nbsp; [🤝 **Contributing**](#-contributing)
 
 </div>
 
 ---
 
-## ✨ What is ContractLens?
+## The Problem ContractLens Solves
 
-Most SMEs sign contracts under pressure — NDAs, SaaS agreements, vendor contracts, employment offers — without the bandwidth to scrutinize every clause. A single overlooked indemnification clause or a one-sided IP assignment can cost a business dearly.
+You're a founder. A potential partner sends over a 14-page vendor agreement. Your options are:
 
-**ContractLens** solves this with a one-click, AI-powered analysis pipeline. Upload any contract in any format, and within seconds you'll receive:
+- Pay a lawyer **$400/hour** to review it
+- Sign and hope for the best
+- Try to parse dense legalese yourself at midnight
 
-- 📊 A **risk score** from 0–100
-- 🔍 Every **risky clause** flagged by category and severity
-- 🧠 Plain-English **explanations** written for non-lawyers
-- ✍️ Legally-sound **suggested rewrites** that protect your business
+**ContractLens is option 4.** Drop the contract in, get a full risk breakdown in seconds — which clauses are dangerous, why they matter, and exactly how to rewrite them.
+
+It doesn't replace your lawyer. It means you walk into that conversation already knowing what to ask about.
 
 ---
 
 ## 🎬 How It Works
 
 <div align="center">
-<img src="docs/assets/workflow.png" alt="ContractLens Workflow" width="85%" />
+<img src="docs/assets/workflow.png" alt="ContractLens 4-step workflow" width="85%" />
 </div>
 
 <br/>
 
-| Step | What Happens |
-|:----:|:-------------|
-| **1. Upload** | Drag & drop or browse for your contract. Import directly from Google Drive or Dropbox. |
-| **2. Parse** | The AI reads and parses the document — whether it's a PDF, Word doc, image scan, plain text, or CSV. |
-| **3. Analyze** | Gemini 3.1 Pro examines the contract against 5 critical legal vectors and produces a structured risk report. |
-| **4. Review** | Each flagged clause shows a side-by-side diff: the original risky text vs. the suggested balanced rewrite. |
+```
+┌─────────────────┐     ┌──────────────────┐     ┌─────────────────────┐     ┌────────────────────┐
+│  1. Upload      │────▶│  2. AI Parses    │────▶│  3. Risk Report     │────▶│  4. Rewrite Ready  │
+│                 │     │                  │     │                     │     │                    │
+│  PDF, Word,     │     │  Document is     │     │  Every risky clause │     │  Side-by-side diff │
+│  Image, Text,   │     │  read, chunked   │     │  is scored High /   │     │  shows original vs │
+│  Drive, Dropbox │     │  and analyzed    │     │  Medium / Low risk  │     │  balanced rewrite  │
+└─────────────────┘     └──────────────────┘     └─────────────────────┘     └────────────────────┘
+```
 
 ---
 
 ## 🛡️ Key Features
 
-### 🤖 AI-Powered Risk Analysis
-Powered by **Google Gemini 3.1 Pro**, ContractLens uses a purpose-built legal analysis prompt trained across 5 high-risk legal vectors:
+### ⚡ Instant Risk Score — 0 to 100
 
-| Risk Vector | What We Look For |
-|:---|:---|
-| **Indemnification** | Overly broad scope, absence of liability caps, indemnifying the counterparty for their own negligence |
-| **Limitation of Liability** | Asymmetric damage caps, unrealistically low limits that leave your business exposed |
-| **Intellectual Property** | Unintentional background IP assignment, overly broad work-for-hire clauses, perpetual royalty-free licenses |
-| **Termination** | Auto-renewal traps, lack of termination-for-convenience, onerous post-termination obligations |
-| **Payment & Penalties** | Unusually extended payment windows, punitive late fees, hidden penalties |
+Every contract gets a single risk score the moment analysis completes.
 
-### 📁 Universal Format Support
-ContractLens handles virtually any contract format:
+| Score Range | What It Means | Indicator |
+|:-----------:|:--------------|:---------:|
+| **0 – 29** | Low risk. Standard terms, nothing alarming. | 🟢 |
+| **30 – 69** | Moderate risk. A few clauses warrant attention. | 🟡 |
+| **70 – 100** | High risk. Do not sign without changes. | 🔴 |
 
-```
-PDF  ·  Word (.doc, .docx)  ·  Images (JPG, PNG, WEBP)  ·  Plain Text  ·  Markdown  ·  CSV
-```
+---
 
-- **Images & PDFs** are sent as multimodal inputs directly to Gemini's vision model
-- **Word documents** are processed via `mammoth` server-side for accurate text extraction  
-- **Text/Markdown/CSV** files are streamed and passed as plain text
+### 🔍 Clause-Level Analysis Across 5 Legal Vectors
 
-### ☁️ Cloud Storage Integrations
-Import contracts directly from your cloud storage — no downloads required:
+ContractLens doesn't just flag "something looks wrong." It tells you *exactly* what to look at and why.
+
+| Legal Vector | What ContractLens Flags |
+|:-------------|:------------------------|
+| **Indemnification** | Overly broad scope, no liability cap, indemnifying the counterparty for *their own* negligence |
+| **Limitation of Liability** | Asymmetric caps — your damages capped low while theirs are unlimited |
+| **Intellectual Property** | Accidental background IP transfers, work-for-hire overreach, perpetual royalty-free licenses |
+| **Termination** | Auto-renewal traps, no termination-for-convenience right, punishing post-termination obligations |
+| **Payment & Penalties** | Payment windows over 60 days, compounding late fees, hidden penalty structures |
+
+---
+
+### 📁 Upload Anything — It Handles It
+
+ContractLens accepts every format a contract might arrive in:
+
+| Format | How It's Processed |
+|:-------|:-------------------|
+| **PDF** | Sent as a multimodal binary directly to the AI vision pipeline |
+| **Word (.doc / .docx)** | Extracted server-side via `mammoth` before analysis |
+| **Images (JPG, PNG, WEBP)** | Treated as scanned documents via the vision pipeline |
+| **Plain Text / Markdown** | Streamed directly as-is |
+| **CSV** | Parsed as plain text, useful for tabular contract data |
+
+---
+
+### ☁️ Import Directly from Cloud Storage
+
+No need to download and re-upload. Connect your cloud storage and pick the file directly.
 
 <table>
   <tr>
-    <td align="center">
-      <img src="https://img.icons8.com/color/48/000000/google-drive--v2.png" width="40"/><br/>
+    <td align="center" width="200">
+      <img src="https://img.icons8.com/color/64/google-drive--v2.png" width="48"/><br/><br/>
       <b>Google Drive</b><br/>
-      OAuth 2.0 · Google Picker API
+      <sub>OAuth 2.0 · Drive Picker API<br/>Supports all file types in Drive</sub>
     </td>
-    <td align="center">
-      <img src="https://img.icons8.com/color/48/000000/dropbox.png" width="40"/><br/>
+    <td width="40"></td>
+    <td align="center" width="200">
+      <img src="https://img.icons8.com/color/64/dropbox.png" width="48"/><br/><br/>
       <b>Dropbox</b><br/>
-      Dropbox Chooser API
+      <sub>Dropbox Chooser SDK<br/>Secure server-side proxy download</sub>
     </td>
   </tr>
 </table>
 
-### 📊 Visual Risk Dashboard
-- **Risk Score Gauge** — A 0–100 score with color-coded severity (🟢 Safe / 🟡 Moderate / 🔴 High Risk)
-- **Severity Badges** — Each clause is tagged `HIGH`, `MEDIUM`, or `LOW` risk
-- **Side-by-Side Diff Viewer** — Word-level diff highlighting exactly what changed between the original and suggested rewrite
-- **Expandable Clause Cards** — Click any clause to expand a full explanation and the diff view
+---
 
-### 🎓 Interactive Onboarding Tour
-A built-in Joyride-powered guided tour walks new users through every feature on first launch — no documentation needed.
+### ✍️ Side-by-Side Diff Viewer
 
-### ⚡ Animated UI with Motion
-Every interaction is polished with `motion/react` animations:
-- Splash screen with animated logo on launch
-- Smooth page transitions between upload → analyzing → results views
-- Staggered clause card animations as results load
-- Animated analysis progress bar with live status messages
+For every flagged clause you get a **word-level diff** — not just a rewrite, but a precise visual of what changed and why:
+
+```
+┌─────────────────────────────┐    ┌──────────────────────────────────────┐
+│  ORIGINAL (Risky)           │    │  SUGGESTED REWRITE (Balanced)        │
+│                             │    │                                      │
+│  "The Client shall          │    │  "Each party shall indemnify the     │
+│   indemnify Provider        │    │   other party for losses arising     │
+│   against ALL claims..."    │    │   solely from its own negligence..." │
+│                             │    │                                      │
+│   ~~against ALL claims~~    │    │   + for losses arising solely from   │
+└─────────────────────────────┘    └──────────────────────────────────────┘
+```
+
+Red = what was removed. Green = what the safer version adds. Grey = unchanged context.
+
+---
+
+### 🎓 Built-in Guided Tour
+
+First time opening ContractLens? A step-by-step onboarding tour (powered by react-joyride) walks you through every feature automatically. You can replay it any time from the navbar.
+
+---
+
+### 🎨 Animated, Polished Interface
+
+ContractLens feels premium to use:
+
+- **Splash screen** — branded animated intro on every launch
+- **Drag-and-drop** upload zone with live visual feedback
+- **Analyzing screen** — animated orbiting rings + live status updates as the AI works
+  - *"Parsing document structure..."*
+  - *"Identifying high-risk clauses..."*
+  - *"Evaluating severity & legal implications..."*
+  - *"Drafting balanced rewrites..."*
+- **Results** — clause cards animate in sequentially, expand on click
+- All transitions powered by `motion/react`
 
 ---
 
 ## 🏗️ Tech Stack
 
 ```
-Frontend            Next.js 15 (App Router)  ·  React 19  ·  TypeScript 5.9
-Styling             Tailwind CSS 4.x  ·  tw-animate-css
-Animations          motion/react (Framer Motion)
-AI                  Google Gemini 3.1 Pro (@google/genai)
-Document Parsing    mammoth (Word)  ·  Gemini Vision (PDF + Images)
-Diff Engine         diff (word-level comparison)
-Cloud Integrations  Google Drive Picker API  ·  Dropbox Chooser API
-Onboarding          react-joyride
-Icons               lucide-react
+┌─────────────────────────────────────────────────────────────────────┐
+│  CONTRACTLENS — TECHNICAL OVERVIEW                                  │
+├────────────────────┬────────────────────────────────────────────────┤
+│  Framework         │  Next.js 15  (App Router, Server Actions)      │
+│  Language          │  TypeScript 5.9  (strict mode)                 │
+│  UI Library        │  React 19  (concurrent rendering)              │
+│  Styling           │  Tailwind CSS 4.x + tw-animate-css             │
+│  Animations        │  motion/react  (Framer Motion v12)             │
+│  AI Engine         │  Google Gemini via @google/genai SDK           │
+│  Word Parsing      │  mammoth  (server action)                      │
+│  Diff Engine       │  diff  (word-level comparison)                 │
+│  Cloud: Drive      │  Google Drive Picker API + GIS OAuth 2.0       │
+│  Cloud: Dropbox    │  Dropbox Chooser JS SDK                        │
+│  Onboarding        │  react-joyride                                 │
+│  Icons             │  lucide-react                                  │
+└────────────────────┴────────────────────────────────────────────────┘
 ```
 
 ---
@@ -136,56 +192,59 @@ Icons               lucide-react
 
 ### Prerequisites
 
-- **Node.js** 18+ and **npm**
-- A **Google Gemini API key** — [Get one free](https://aistudio.google.com/app/apikey)
-- *(Optional)* Google Cloud project with Drive Picker API enabled
-- *(Optional)* Dropbox developer account for cloud import
+Before you run ContractLens locally, you'll need:
 
-### 1. Clone the Repository
+- **Node.js** v18 or later
+- An **AI API key** for the contract analysis engine
+- *(Optional)* A Google Cloud project with the Drive Picker API enabled
+- *(Optional)* A Dropbox app key for Dropbox import
+
+### 1 · Clone
 
 ```bash
 git clone https://github.com/your-username/contractlens.git
 cd contractlens
 ```
 
-### 2. Install Dependencies
+### 2 · Install
 
 ```bash
 npm install
 ```
 
-### 3. Configure Environment Variables
-
-Copy the example environment file and fill in your keys:
+### 3 · Set up environment variables
 
 ```bash
 cp .env.example .env.local
 ```
 
-Then edit `.env.local`:
+Open `.env.local` and configure:
 
 ```env
-# Required — Gemini AI for contract analysis
-NEXT_PUBLIC_GEMINI_API_KEY="your_gemini_api_key_here"
+# ── Required ─────────────────────────────────────────
+# Powers all contract analysis in ContractLens
+NEXT_PUBLIC_GEMINI_API_KEY="your_api_key_here"
 
-# Optional — Google Drive integration
+# ── Optional: Google Drive Import ────────────────────
+# Create a project at console.cloud.google.com
+# Enable: Google Drive API + Google Picker API
 NEXT_PUBLIC_GOOGLE_CLIENT_ID="your_google_client_id"
-NEXT_PUBLIC_GOOGLE_API_KEY="your_google_api_key"
+NEXT_PUBLIC_GOOGLE_API_KEY="your_google_picker_api_key"
 
-# Optional — Dropbox integration
+# ── Optional: Dropbox Import ─────────────────────────
+# Create an app at www.dropbox.com/developers
 NEXT_PUBLIC_DROPBOX_APP_KEY="your_dropbox_app_key"
 ```
 
-> [!IMPORTANT]
-> The Gemini API key is the only **required** key. All cloud storage integrations are optional — the app works fully without them.
+> **Note:** Only the `NEXT_PUBLIC_GEMINI_API_KEY` is required. ContractLens runs fully without the cloud storage integrations — those are progressive enhancements.
 
-### 4. Run the Development Server
+### 4 · Run
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open **[http://localhost:3000](http://localhost:3000)** — you'll see the ContractLens splash screen.
 
 ---
 
@@ -193,131 +252,137 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ```
 contractlens/
-├── app/
+│
+├── app/                          # Next.js App Router
 │   ├── api/
-│   │   └── fetch-url/          # Proxy endpoint for Dropbox file download
-│   ├── actions.ts              # Server action: Word document text extraction
-│   ├── globals.css             # Global styles
-│   ├── layout.tsx              # Root layout with metadata
-│   └── page.tsx                # Main application (single-page)
+│   │   └── fetch-url/
+│   │       └── route.ts          # Server proxy: Dropbox secure file download
+│   │
+│   ├── actions.ts                # Server Action: Word document text extraction (mammoth)
+│   ├── globals.css               # Base styles
+│   ├── layout.tsx                # Root HTML layout + metadata
+│   └── page.tsx                  # ContractLens — entire application UI
+│
 ├── hooks/
-│   └── use-mobile.ts           # Responsive breakpoint hook
+│   └── use-mobile.ts             # Responsive breakpoint hook
+│
 ├── lib/
-│   └── utils.ts                # Utility functions (cn, etc.)
+│   └── utils.ts                  # cn() utility (clsx + tailwind-merge)
+│
 ├── docs/
-│   └── assets/                 # README images and documentation assets
-├── .env.example                # Environment variable template
-├── next.config.ts              # Next.js configuration
+│   └── assets/
+│       ├── hero_banner.png       # README header image
+│       └── workflow.png          # README workflow diagram
+│
+├── .env.example                  # Environment variable reference
+├── next.config.ts                # Next.js config
+├── tsconfig.json                 # TypeScript config
 └── package.json
 ```
 
 ---
 
-## 🔌 API Reference
+## 🔌 Internal API
+
+ContractLens has one internal API route used for the Dropbox integration.
 
 ### `POST /api/fetch-url`
 
-A server-side proxy used to securely download files from Dropbox (avoiding CORS restrictions).
+A server-side proxy that downloads a file from a Dropbox direct link. This avoids CORS issues and prevents the raw Dropbox URL from being exposed on the client.
 
-**Request body:**
+**Request:**
 ```json
-{
-  "url": "https://dl.dropboxusercontent.com/..."
-}
+{ "url": "https://dl.dropboxusercontent.com/scl/fi/..." }
 ```
 
 **Response:**
 ```json
 {
-  "base64": "<base64-encoded-file-content>",
+  "base64": "<base64-encoded file content>",
   "contentType": "application/pdf"
 }
 ```
 
 ---
 
-### Server Action: `extractWordText(formData)`
+## 🧠 Analysis Engine — How the AI Works
 
-Extracts plain text from `.doc` / `.docx` files server-side using the `mammoth` library. Called from the client via `'use server'` actions.
-
-**Input:** `FormData` containing a `file` field  
-**Output:** Extracted plain text string
-
----
-
-## 🧠 AI Analysis Engine
-
-The analysis prompt instructs Gemini to behave as an **expert contract lawyer and General Counsel for SMEs**. The structured output schema enforces:
+The contract is sent to the AI with a tightly constrained system prompt — instructing it to act as an **expert contract lawyer and General Counsel for SMEs**. The model returns a strict JSON schema:
 
 ```typescript
 interface AnalysisResult {
-  riskScore: number;       // 0 (safe) → 100 (extremely risky)
-  summary: string;         // Plain-English overall risk summary
-  clauses: Clause[];       // Array of flagged clauses
-}
-
-interface Clause {
-  originalText: string;    // Exact quote from the contract
-  severity: 'High' | 'Medium' | 'Low';
-  explanation: string;     // Non-lawyer-friendly explanation
-  suggestedRewrite: string; // Balanced, legally sound replacement
+  riskScore: number;          // 0 = completely safe · 100 = do not sign
+  summary: string;            // Plain-English paragraph summarizing overall risk
+  clauses: {
+    originalText: string;     // Verbatim quote from the contract
+    severity: 'High' | 'Medium' | 'Low';
+    explanation: string;      // Why this is risky, in plain English
+    suggestedRewrite: string; // A legally balanced replacement clause
+  }[];
 }
 ```
 
-The model runs at `temperature: 0.2` for consistent, reliable legal analysis with minimal hallucination.
+**Why `temperature: 0.2`?** Legal analysis needs consistency. Low temperature keeps the model grounded in the contract text and reduces hallucination. The schema-enforced JSON output ensures results are always parseable and structured.
 
 ---
 
-## 🔐 Privacy & Security
+## 🔐 Privacy
 
-- **No data is stored.** Contracts are processed in-memory and sent directly to the Gemini API over HTTPS. Nothing is persisted to any database.
-- **API keys are scoped.** The Google Drive integration requests only `drive.readonly` scope.
-- **Dropbox downloads** go through a server-side proxy to prevent exposing direct Dropbox URLs on the client.
-- This tool is intended as a **decision-support aid**, not a replacement for qualified legal counsel.
+- **Zero persistence.** ContractLens holds your contract in memory only for the duration of the analysis. Nothing is written to disk or any database.
+- **Direct HTTPS.** File content goes from your browser → our server → AI API → back to your browser. No third-party logging.
+- **Minimal OAuth scope.** The Google Drive integration requests `drive.readonly` only — ContractLens cannot modify or delete your Drive files.
+- **Dropbox proxy.** The Dropbox file download goes through our server route to avoid leaking the direct Dropbox URL on the client.
 
-> [!WARNING]
-> ContractLens is an AI-powered tool. Always consult a qualified legal professional before making any binding decisions based on the analysis output.
+> ⚠️ ContractLens is a decision-support tool, not legal advice. Always review AI output with a qualified legal professional before signing any agreement.
 
 ---
 
 ## 🛠️ Scripts
 
-| Command | Description |
-|:---|:---|
-| `npm run dev` | Start the development server at `localhost:3000` |
-| `npm run build` | Build the production bundle |
-| `npm run start` | Start the production server |
-| `npm run lint` | Run ESLint across the project |
-| `npm run clean` | Clean the Next.js build cache |
+| Command | What It Does |
+|:--------|:-------------|
+| `npm run dev` | Dev server at `localhost:3000` with hot reload |
+| `npm run build` | Production build (checks for type errors) |
+| `npm run start` | Serve the production build locally |
+| `npm run lint` | Run ESLint across the codebase |
+| `npm run clean` | Wipe the `.next` build cache |
 
 ---
 
 ## 🤝 Contributing
 
-Contributions are welcome! Here's how to get started:
+ContractLens is open source. Contributions, bug reports, and feature ideas are very welcome.
 
-1. **Fork** the repository
-2. **Create** a feature branch: `git checkout -b feature/my-new-feature`
-3. **Commit** your changes: `git commit -m 'feat: add some feature'`
-4. **Push** to the branch: `git push origin feature/my-new-feature`
-5. **Open** a Pull Request
+```bash
+# 1. Fork → Clone
+git clone https://github.com/your-username/contractlens.git
 
-Please follow [Conventional Commits](https://www.conventionalcommits.org/) for commit messages.
+# 2. Create a branch
+git checkout -b feat/your-feature-name
+
+# 3. Make your changes, then commit
+git commit -m "feat: describe what you changed"
+
+# 4. Push and open a PR
+git push origin feat/your-feature-name
+```
+
+Please use [Conventional Commits](https://www.conventionalcommits.org/) — `feat:`, `fix:`, `docs:`, `refactor:`, etc.
 
 ---
 
 ## 📄 License
 
-Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more information.
+MIT © ContractLens Contributors. See [LICENSE](LICENSE) for full terms.
 
 ---
 
 <div align="center">
 
-Built with ❤️ for founders and SMEs who deserve legal clarity.
+Built for the founders who sign contracts they shouldn't have to read alone.
 
 <br/>
 
-<a href="#">⭐ Star this repo if ContractLens saved your business!</a>
+**⭐ Star this repo if ContractLens helped protect your business.**
 
 </div>
